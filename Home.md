@@ -7,4 +7,6 @@ Known errors and typos.
 | 30 | 0.0.3916 | Equation 2.15 y_i should not be bold faced |
 | 30 | 0.0.3916 | Between 2.16 and 2.16, "solving the" should be "solving for the" |
 | 37 | 0.0.3916 | Equation 3.2 upper limit should be n-1 |
+| 39 | 0.0.3916 | Line after eq. 3.12, "time" should be "term" |
+
 
