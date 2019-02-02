@@ -1,14 +1,14 @@
 Known errors and typos. 
 
 
-| Page | Version | Correction |
-|------|---------|------------|
-| 29 | 0.0.3916 | Equation 2.11 last index should be a_{p-1} not a_{n-1} |
-| 30 | 0.0.3916 | Equation 2.15 y_i should not be bold faced |
-| 30 | 0.0.3916 | Between 2.16 and 2.17, "solving the" should be "solving for the" |
-| 37 | 0.0.3916 | Equation 3.2 upper limit should be n-1 |
-| 39 | 0.0.3916 | Line after eq. 3.12, "time" should be "term" |
-| 46 | 0.0.3916 | Equation 3.26, right bracket "]" is missing just to left of equal sign |
+| Page | Version | Correction | First Version Fixed in |
+|------|---------|------------|------------------------|
+| 29 | 0.0.3916 | Equation 2.11 last index should be a_{p-1} not a_{n-1} | 0.0.3920 |
+| 30 | 0.0.3916 | Equation 2.15 y_i should not be bold faced | 0.0.3921 |
+| 30 | 0.0.3916 | Between 2.16 and 2.17, "solving the" should be "solving for the" | 0.0.3922|
+| 37 | 0.0.3916 | Equation 3.2 upper limit should be n-1 | 0.0.3923 |
+| 39 | 0.0.3916 | Line after eq. 3.12, "time" should be "term" | 0.0.3924 |
+| 46 | 0.0.3916 | Equation 3.26, right bracket "]" is missing just to left of equal sign | 0.0.3925|
 
 
 
