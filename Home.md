@@ -9,7 +9,7 @@ Known errors and typos.
 | 37 | 0.0.3916 | Equation 3.2 upper limit should be n-1 | 0.0.3923 |
 | 39 | 0.0.3916 | Line after eq. 3.12, "time" should be "term" | 0.0.3924 |
 | 46 | 0.0.3916 | Equation 3.26, right bracket "]" is missing just to left of equal sign | 0.0.3925|
-| 52 | 0.0.3916 | First line in section "Constrained ( ...", lower case x_0 should be upper case X | |
+| 52 | 0.0.3916 | First line in section "Constrained ( ...", lower case x_0 should be upper case X_0 | |
 
 
 
