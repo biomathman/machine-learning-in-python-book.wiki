@@ -10,6 +10,7 @@ Known errors and typos.
 | 39 | 0.0.3916 | Line after eq. 3.12, "time" should be "term" | 0.0.3924 |
 | 46 | 0.0.3916 | Equation 3.26, right bracket "]" is missing just to left of equal sign | 0.0.3925|
 | 52 | 0.0.3916 | First line in section "Constrained ( ...", lower case x_0 should be upper case X_0 | 0.0.3929 |
+| 61 | 0.0.3916 | Line under equation 5.1 "are p undetermined" should read as "are p+1 undetermined" | 0.0.3930 |
 
 
 
