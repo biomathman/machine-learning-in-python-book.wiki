@@ -1,4 +1,4 @@
-``def find_plateau_centers(Z,xmin,xmax,ymin,ymax):
+<def find_plateau_centers(Z,xmin,xmax,ymin,ymax):
     U=np.unique(Z)
     centers=[]
     for x in U:
@@ -10,4 +10,4 @@
                     locs.append((ix,iy))
         center=list(np.mean(locs,axis=0))
         centers.append((x,center))
-    return(centers)''
+    return(centers)>
