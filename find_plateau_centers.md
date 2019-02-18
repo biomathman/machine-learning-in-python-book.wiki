@@ -10,4 +10,4 @@
                     locs.append((ix,iy))
         center=list(np.mean(locs,axis=0))
         centers.append((x,center))
-    return(centers)
+    return(centers)''
