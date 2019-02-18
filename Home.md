@@ -16,5 +16,5 @@ Known errors and typos.
 | 85ff | 0.0.3916 | Entire discussion on Hill functions, exponent should be m and not n; in denominator of 8.2, a should be a^m | 0.0.3942 |
 | 89 | 0.0.3916 | Equation 8.4 final x_i should be y_i | 0.0.3942 |
 | 98 | 0.0.3916 | First code box should have DISP=X[:,0]; HP=X[:,1] and not the other way around; order of arguments to call to cluster_Center(u, DISP, HP, p); print statement has headers of HP and DISP reversed; second code block definitions of xmax/ymax and xmin/ymin are reversed | 0.0.3950 |
-| 99 | | New code block [[find_plateau_centers]] added to put labels in center of plateau. Corresponding figure 9.4 modified and pushed to following page (previously blank). | 0.0.3950 |
+| 99 | | New code block [[find_plateau_centers]] added to put labels in center of plateau. Corresponding figure 9.4 modified and pushed to following page (previously blank). | 0.0.3952 |
 
