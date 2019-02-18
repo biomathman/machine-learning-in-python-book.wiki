@@ -18,4 +18,5 @@ Known errors and typos.
 | 98 | 0.0.3916 | First code box should have DISP=X[:,0]; HP=X[:,1] and not the other way around; order of arguments to call to cluster_Center(u, DISP, HP, p); print statement has headers of HP and DISP reversed; second code block definitions of xmax/ymax and xmin/ymin are reversed | 0.0.3950 |
 | 95 | 0.0.3916 | Figure 9.3 enlarged and in color | 0.0.3955 |
 | 99 | | New code block [[find_plateau_centers]] added to put labels in center of plateau. Corresponding figure 9.4 modified and pushed to following page (previously blank). | 0.0.3952 |
+| 101 | 0.0.3916 | references to "Chapters ??, ??, and ??" should just be to Chapter (20) | 0.0.3959 |
 
