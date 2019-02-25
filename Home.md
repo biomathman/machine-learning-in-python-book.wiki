@@ -19,5 +19,5 @@ Known errors and typos.
 | 95 | 0.0.3916 | Figure 9.3 enlarged and in color | 0.0.3955 |
 | 99 | | New code block [[find_plateau_centers]] added to put labels in center of plateau. Corresponding figure 9.4 modified and pushed to following page (previously blank). | 0.0.3952 |
 | 101 | 0.0.3916 | references to "Chapters ??, ??, and ??" (near bottom of page) should just be to Chapter (20) | 0.0.3959 |
-| 118 | 0.0.3916 | Enumerated list describing ROC algorithm, step 5b, replace TP/N with FP/N in two locations. Same correction in step 6 with index i.| | 
+| 118 | 0.0.3916 | Enumerated list describing ROC algorithm, step 5b, replace TP/N with FP/N in two locations. Same correction in step 6 with index i. The subsequent code block is correct. | | 
 
