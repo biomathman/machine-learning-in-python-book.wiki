@@ -1,4 +1,5 @@
-```def ROC(Y,Prob):
+```
+def ROC(Y,Prob):
     if (len(Y)!=len(Prob)):
         print("Length mismatch")
         return([])
