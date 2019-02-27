@@ -19,5 +19,7 @@ Known errors and typos.
 | 95 | 0.0.3916 | Figure 9.3 enlarged and in color | 0.0.3955 |
 | 99 | | New code block [[find_plateau_centers]] added to put labels in center of plateau. Corresponding figure 9.4 modified and pushed to following page (previously blank). | 0.0.3952 |
 | 101 | 0.0.3916 | references to "Chapters ??, ??, and ??" (near bottom of page) should just be to Chapter (20) | 0.0.3959 |
-| 118 | 0.0.3916 | Enumerated list describing ROC algorithm. Step 5a should read as "Calculate the number of true positives (TP) and number of false positives (FP) in the sub-list."  In step 5b, replace TP/N with FP/N in two locations, as in "Plot the point (FP/N, TP/P )". Same correction in step 6 with index i. The subsequent code block is correct. | 0.0.3964 | 
+| 118 | 0.0.3916 | Enumerated list describing ROC algorithm, Step 5 should begin: "For each (y_j , p_j) in in the list of k pairs:"| |
+| 118 | 0.0.3916 | Enumerated list describing ROC algorithm, Step 51 should read as: "If y j = 1 then at the threshold of p_j the prediction will be a true positive (TP); increment TP . If y_j = 0, a prediction of 1 at a threshold of p_j will be a false positive (FP); increment FP." | |
+| 118 | 0.0.3916 | Enumerated list describing ROC algorithm.  In step 5b, replace TP/N with FP/N in two locations, as in "Plot the point (FP/N, TP/P )". Same correction in step 6 with index i. The subsequent code block is correct. | 0.0.3964 | 
 
