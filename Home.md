@@ -21,6 +21,6 @@ Known errors and typos.
 | 101 | 0.0.3916 | references to "Chapters ??, ??, and ??" (near bottom of page) should just be to Chapter (20) | 0.0.3959 |
 | 114 | 0.0.3916 | Enumerated list describing ROC algorithm, Step 5 should begin: "For each (y_j , p_j) in in the list of k pairs:"| 0.0.3968 |
 | 114 | 0.0.3916 | Enumerated list describing ROC algorithm, Step 5a should read as: "If y j = 1 then at the threshold of p_j the prediction will be a true positive (TP); increment TP . If y_j = 0, a prediction of 1 at a threshold of p_j will be a false positive (FP); increment FP." | 0.0.3968 |
-| 114 | 0.0.3916 | Enumerated list describing ROC algorithm.  In step 5b, replace TP/N with FP/N in two locations, as in "Plot the point (FP/N, TP/P )". Same correction in step 6 with index i. The subsequent code block is correct. | 0.0.3964 | 
+| 114 | 0.0.3916 | Enumerated list describing ROC algorithm.  In step 5b, replace TP/N with FP/N in two locations, as in "Plot the point (FP/N, TP/P)". Same correction in step 6 with index i. The subsequent code block is correct. | 0.0.3964 | 
 | 114 | 0.0.3916 | Code for ROC curve made more pythonic and readable (see [[ROC CURVE]]) | 0.0.3972 |
 | 118ff | 0.0.3916 | Figures 12.1/2, equation in center of neuron should start with w_0, not x_0 | |
