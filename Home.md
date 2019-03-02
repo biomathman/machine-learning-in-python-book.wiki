@@ -28,4 +28,4 @@ Known errors and typos.
 | 118ff | | Figure 12.2 is replaced with new example illustrating linear separation and two new figures (incrementing subsequent figure numbers). | 0.0.4083 |
 | 126 | 0.0.3916 | Figure 12.5 (now figure 12.6) is updated to include ROC curves for logistic regression in addition to neural network. | 0.0.4083 |
 | 130 | 0.0.3916 | The text before the middle code block should say three layers of nine nodes to be consistent with the actual code shown | 0.0.4083 |
-|
+| 132 | 0.0.3916 | Paragraphs reordered for clarity | 0.0.4083 | 
