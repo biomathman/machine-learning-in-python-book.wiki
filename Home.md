@@ -23,4 +23,9 @@ Known errors and typos.
 | 114 | 0.0.3916 | Enumerated list describing ROC algorithm, Step 5a should read as: "If y j = 1 then at the threshold of p_j the prediction will be a true positive (TP); increment TP . If y_j = 0, a prediction of 1 at a threshold of p_j will be a false positive (FP); increment FP." | 0.0.3968 |
 | 114 | 0.0.3916 | Enumerated list describing ROC algorithm.  In step 5b, replace TP/N with FP/N in two locations, as in "Plot the point (FP/N, TP/P)". Same correction in step 6 with index i. The subsequent code block is correct. | 0.0.3964 | 
 | 114 | 0.0.3916 | Code for ROC curve made more pythonic and readable (see [[ROC CURVE]]) | 0.0.3972 |
-| 118ff | 0.0.3916 | Figures 12.1/2, equation in center of neuron should start with w_0, not x_0 | |
+| 118ff | 0.0.3916 | Figures 12.1/2, equation in center of neuron should start with w_0, not x_0 | 0.0.3972 |
+| 118ff | 0.0.3916 | Figure 12.1 is replaced by figure 12.2; old figure 12.1 removed. | 0.0.4083 |
+| 118ff | | Figure 12.2 is replaced with new example illustrating linear separation and two new figures (incrementing subsequent figure numbers). | 0.0.4083 |
+| 126 | 0.0.3916 | Figure 12.5 (now figure 12.6) is updated to include ROC curves for logistic regression in addition to neural network. | 0.0.4083 |
+| 130 | 0.0.3916 | The text before the middle code block should say three layers of nine nodes to be consistent with the actual code shown | 0.0.4083 |
+|
