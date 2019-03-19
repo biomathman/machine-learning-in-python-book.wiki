@@ -29,3 +29,5 @@ Known errors and typos.
 | 126 | 0.0.3916 | Figure 12.5 (now figure 12.6) is updated to include ROC curves for logistic regression in addition to neural network. | 0.0.4083 |
 | 130 | 0.0.3916 | The text before the middle code block should say three layers of nine nodes to be consistent with the actual code shown | 0.0.4083 |
 | 132 | 0.0.3916 | Paragraphs reordered for clarity | 0.0.4083 | 
+| 117-136 | 0.0.3916 | Chapter 12 Neural Nets rewritten to include corrected description of learning algorithm; example of  how perceptron works; comparison of red wine example with logistic regression feature by feature | 0.0. 4119 |
+| 137-140 | 0.0.3916 | Chapter 13 Naive Bayes significantly extended to include additional material including 1-Hot Encoding exaple. New pages 137-148 | 0.0.4231 |
