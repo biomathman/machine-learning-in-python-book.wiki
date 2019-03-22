@@ -31,5 +31,7 @@ Known errors and typos.
 | 132 | 0.0.3916 | Paragraphs reordered for clarity | 0.0.4083 | 
 | 117-136 | 0.0.3916 | Chapter 12 Neural Nets rewritten to include corrected description of learning algorithm; example of  how perceptron works; comparison of red wine example with logistic regression feature by feature | 0.0. 4119 |
 | 137-140 | 0.0.3916 | Chapter 13 Naive Bayes significantly extended to include additional material including 1-Hot Encoding example; ICA analysis. New pages 137-148 | 0.0.4231 |
-| 148ff | 0.0.3916 | Above eq. 15.4, between 15.4 and 15.5, and in eqs. 15.4 and 15.5, references to vector x should be to scalar x. In eq. 15.8 the scalar x on the LHS should be a vector x | 0.0.4233 | 
+| 148ff | 0.0.3916 | Above eq. 15.4, between 15.4 and 15.5, and in eqs. 15.4 and 15.5, references to vector x should be to scalar x. In eq. 15.8 the scalar x on the LHS should be a vector x | 0.0.4233 |
+| 149 | 0.0.3916 | Incorrect page reference for visualize_classifier_contours fixed | 0.0.4313 |
+| 149ff | 0.0.3916 | Single runs for LDA and QDA replaced by 100 train/test splits | 4313 | 
 | 218ff | 0.0.3916 | Appendix A revised to include definitions of skewness, kurtosis, and formulas for explicit calculation of variance and standard deviation | 0.0.4231 |
