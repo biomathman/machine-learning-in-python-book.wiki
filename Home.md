@@ -35,5 +35,5 @@ Known errors and typos.
 | 149 | 0.0.3916 | Incorrect page reference for visualize_classifier_contours fixed | 0.0.4313 |
 | 149ff | 0.0.3916 | Single runs for LDA and QDA replaced by 100 train/test splits | 0.0.4313 | 
 | 164f | 0.0.3916 | Added discussion of curse of dimensionality to end of chapter on PCA (new pages 175ff) | 0.0.4931 |
-| 165 | 0.0.3916 | First para. ch 17. Replaces all occurrences of "cluster","clusters",clustering with "class", "classes",classification. Word "as" on next to last line of parag. is misspelled. Remove reference to kmeans. | | 
+| 165ff | 0.0.3916 | In ch 17. Replaces all occurrences of "cluster","clusters",clustering with "class", "classes",classification. Word "as" on next to last line of parag. 1 is misspelled. Remove reference to kmeans in parag. 1 as not relevant. Paragraph between 17.11 and 17.12, sentence ending "point" should be "data point." Equation between 17.11 and 17.12, replace c with w. Before eq. 17.12, missing a space between "vector" and x. Fix spacing above eq. 17.14. | | 
 | 218ff | 0.0.3916 | Appendix A revised to include definitions of skewness, kurtosis, and formulas for explicit calculation of variance and standard deviation | 0.0.4231 |
