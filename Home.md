@@ -14,6 +14,7 @@ Known errors and typos.
 | 72 | 0.0.3916 | Figure 5.4, label on both figures, x-axis, should be "value of ridge parameter" | 0.0.3932 |
 | 84 | 0.0.3916 | Equation 8.1 limits on sum should be 0 to n-1 | 0.0.3942 |
 | 85ff | 0.0.3916 | Entire discussion on Hill functions, exponent should be m and not n; in denominator of 8.2, a should be a^m | 0.0.3942 |
+| 86ff | 0.0.4669 | Adding several pages discussing gradient descent and optimization | 0.0.4803 |
 | 89 | 0.0.3916 | Equation 8.4 final x_i should be y_i | 0.0.3942 |
 | 98 | 0.0.3916 | First code box should have DISP=X[:,0]; HP=X[:,1] and not the other way around; order of arguments to call to cluster_Center(u, DISP, HP, p); print statement has headers of HP and DISP reversed; second code block definitions of xmax/ymax and xmin/ymin are reversed | 0.0.3950 |
 | 95 | 0.0.3916 | Figure 9.3 enlarged and in color | 0.0.3955 |
@@ -37,4 +38,6 @@ Known errors and typos.
 | 164f | 0.0.3916 | Added discussion of curse of dimensionality to end of chapter on PCA (new pages 175ff) | 0.0.4931 |
 | 165ff | 0.0.3916 | In ch 17. Replaces all occurrences of "cluster","clusters",clustering with "class", "classes",classification. Word "as" on next to last line of parag. 1 is misspelled. Remove reference to kmeans in parag. 1 as not relevant. Paragraph between 17.11 and 17.12, sentence ending "point" should be "data point." Equation between 17.11 and 17.12, replace c with w. Before eq. 17.12, missing a space between "vector" and x. Fix spacing above eq. 17.14. | 0.0.4408 | 
 | 173-4 | 0.0.3916 | Decision tree models modified to demonstrate average errors of 100 train/test splits. | 0.0.4421 |
+| 209ff | 0.0.4669 | Added new chapter 20 (between old chapters 20 and 21) comparing classifiers, heart-disease model from ML/UCI model. | 0.0.4803 | 
+| 226ff | 0.0.4669 | Add discussion of CH measure as ratio of dispersions (sums of variances) | 0.0.4231 |
 | 218ff | 0.0.3916 | Appendix A revised to include definitions of skewness, kurtosis, and formulas for explicit calculation of variance and standard deviation | 0.0.4231 |
