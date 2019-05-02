@@ -1,4 +1,4 @@
-Known errors and typos in version 0.1.X 
+Known errors and typos in version 0.1.X. For earlier versions see appropriate link in the list on the right. 
 
 
 | Page | Version | Correction | First Version Fixed in |
