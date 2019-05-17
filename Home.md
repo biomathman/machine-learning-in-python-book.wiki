@@ -3,4 +3,5 @@ Known errors and typos in version 0.1.X. For earlier versions see appropriate li
 
 | Page | Version | Correction | First Version Fixed in |
 |------|---------|------------|------------------------|
-| 234 | 0.1.5029 | The word "centerline" to the left of figure 21.9 should be removed | |
+| 153 | 0.1.5029 | Implementation of 1-Hot encoding for variable "origin" is replaced by use of the function label_binarizer. Text on bottom half of page replaced. Earlier code block erroneously included "cyl" in feature matrix. | 0.1.5043 |
+| 234 | 0.1.5029 | The word "centerline" to the left of figure 21.9 should be removed | 0.1.5043 |
