@@ -3,7 +3,8 @@ Known errors and typos in version 0.1.X. For earlier versions see appropriate li
 
 | Page | Version | Correction | First Version Fixed in |
 |------|---------|------------|------------------------|
-| 153 | 0.1.5029 | Implementation of 1-Hot encoding for variable "origin" is replaced by use of the function label_binarizer. Text on bottom half of page replaced. Earlier code block erroneously included "cyl" in feature matrix. | 0.1.5043 |
+| 152 | 0.1.5029 | last line of code has spurious comment that should be deleted | 0.1.5075 |
+| 153-154 | 0.1.5029 | Implementation of 1-Hot encoding for variable "origin" is replaced by use of the function get_dummies. Text on bottom half of page replaced. Earlier code block erroneously included "cyl" in feature matrix. | 0.1.5075 |
 | 210-212 | 0.1.5029 | Implementation of 1-Hot encoding on these pages is replaced by a use of the built in function get_dummies | 0.1.5058 |
 | 212 | 0.1.5029 | Second code block: spurious word "We" and end of 5th line from bottom should be removed. | 0.1.5058 |
 | 234 | 0.1.5029 | The word "centerline" to the left of figure 21.9 should be removed | 0.1.5043 |
