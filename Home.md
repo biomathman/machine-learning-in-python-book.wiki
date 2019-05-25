@@ -3,8 +3,7 @@ Known errors and typos in version 0.1.X. For earlier versions see appropriate li
 
 | Page | Version | Correction | First Version Fixed in |
 |------|---------|------------|------------------------|
-| 21 | 0.1.5029 | After the first paragraph after the second code block, a new paragraph has been inserted to 
-discuss the use of sklearn.model_selection.train_test_split | 0.1.5088 | 
+| 21 | 0.1.5029 | After the first paragraph after the second code block, a new paragraph has been inserted to discuss the use of sklearn.model_selection.train_test_split | 0.1.5088 | 
 | 23 | 0.1.5029 | The first line in the second code block should not be repeated.  | 0.1.5088 |
 | 25 | 0.1.5029 | Long code block modified to (a) remove same repeat removed on page 23; (b) replace manual train/test split to use of sklearn.model_selection.train_test_split | 0.1.5088 |
 | 152 | 0.1.5029 | last line of code has spurious comment that should be deleted | 0.1.5075 |
