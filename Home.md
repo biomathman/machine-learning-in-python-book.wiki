@@ -1,5 +1,7 @@
 Known errors and typos in version 0.1.X. For earlier versions see appropriate link in the list on the right. 
 
+PDF files for replacement pages that can be printed and pasted on top of old pages can be found here: https://github.com/biomathman/machine-learning-in-python-book/tree/master/extras/corrected-pages
+
 
 | Page | Version | Correction | First Version Fixed in |
 |------|---------|------------|------------------------|
